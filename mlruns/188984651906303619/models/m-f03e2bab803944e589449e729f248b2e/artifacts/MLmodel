@@ -1,0 +1,22 @@
+artifact_path: file:///sessions/fervent-keen-rubin/work/mlruns/188984651906303619/models/m-f03e2bab803944e589449e729f248b2e/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.10.12
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.2.0
+mlflow_version: 3.12.0
+model_id: m-f03e2bab803944e589449e729f248b2e
+model_size_bytes: 388871
+model_uuid: m-f03e2bab803944e589449e729f248b2e
+prompts: null
+run_id: 7760dd35fab74f2ab64e41033a75631f
+utc_time_created: '2026-05-06 03:12:52.310217'

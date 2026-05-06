@@ -1,0 +1,8 @@
+artifact_location: file:///sessions/fervent-keen-rubin/work/mlruns/188984651906303619
+creation_time: 1778037170685
+experiment_id: '188984651906303619'
+last_update_time: 1778037170685
+lifecycle_stage: active
+name: pima_diabetes_risk
+trace_location: null
+workspace: default

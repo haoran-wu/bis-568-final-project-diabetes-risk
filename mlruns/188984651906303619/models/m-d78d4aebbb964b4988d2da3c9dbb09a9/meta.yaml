@@ -1,0 +1,10 @@
+artifact_location: file:///sessions/fervent-keen-rubin/work/mlruns/188984651906303619/models/m-d78d4aebbb964b4988d2da3c9dbb09a9/artifacts
+creation_timestamp: 1778037200632
+experiment_id: '188984651906303619'
+last_updated_timestamp: 1778037202105
+model_id: m-d78d4aebbb964b4988d2da3c9dbb09a9
+model_type: null
+name: logreg_model
+source_run_id: 52c0468b5b5f47529a806e34ccb07374
+status: 2
+status_message: null

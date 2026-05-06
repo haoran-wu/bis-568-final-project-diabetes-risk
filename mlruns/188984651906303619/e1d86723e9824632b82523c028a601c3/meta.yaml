@@ -1,0 +1,14 @@
+artifact_uri: file:///sessions/fervent-keen-rubin/work/mlruns/188984651906303619/e1d86723e9824632b82523c028a601c3/artifacts
+end_time: 1778037203349
+entry_point_name: ''
+experiment_id: '188984651906303619'
+lifecycle_stage: active
+run_id: e1d86723e9824632b82523c028a601c3
+run_name: xgb_gbtree
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1778037202107
+status: 3
+tags: []
+user_id: fervent-keen-rubin

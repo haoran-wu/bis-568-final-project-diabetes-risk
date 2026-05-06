@@ -1,0 +1,10 @@
+artifact_location: file:///sessions/fervent-keen-rubin/work/mlruns/188984651906303619/models/m-f03e2bab803944e589449e729f248b2e/artifacts
+creation_timestamp: 1778037172302
+experiment_id: '188984651906303619'
+last_updated_timestamp: 1778037173541
+model_id: m-f03e2bab803944e589449e729f248b2e
+model_type: null
+name: xgb_model
+source_run_id: 7760dd35fab74f2ab64e41033a75631f
+status: 2
+status_message: null
